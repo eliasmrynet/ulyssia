@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#180b21">
+  <meta name="description" content="Festival das Divas 2026: conheça Ulyssia Babadeira, candidata 024 e representante da Bahia.">
+  <title>Ulyssia Babadeira · Festival das Divas 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <script src="js/script.js?v=7" defer></script>
+</head>
+<body class="presentation-locked">
+  <section class="presentation-gate" id="presentation-gate" aria-labelledby="presentation-title">
+    <img class="gate-backdrop" src="assets/images/imgdragqueen.jpeg" alt="" aria-hidden="true">
+    <div class="gate-shade" aria-hidden="true"></div>
+    <div class="gate-card">
+      <p class="gate-kicker"><span>✦</span> FESTIVAL DAS DIVAS DRAG QUEEN'S · 2026 <span>✦</span></p>
+      <div class="gate-crown" aria-hidden="true">♛</div>
+      <h1 id="presentation-title">Apresentação da inscrição de <em>Ulisses</em> para o concurso</h1>
+      <p class="gate-instruction">Ajeite a coroa, aumente o brilho e prepare-se para a entrada.</p>
+      <button class="button button-primary gate-start" id="start-presentation" type="button">Começar <span>▶</span></button>
+      <p class="gate-small">Toque para iniciar a apresentação da nossa diva 💅</p>
+    </div>
+    <div class="presentation-stage" id="presentation-stage" hidden>
+      <div class="presentation-window" role="group" aria-label="Apresentação de Ulisses">
+        <p class="stage-label"><span>✦</span> APRESENTAÇÃO OFICIAL <span>✦</span></p>
+        <video id="presentation-video" playsinline preload="auto" poster="assets/images/imgdragqueen.jpeg" aria-label="Vídeo de apresentação de Ulisses">
+          <source src="assets/videos/apresetacao.mp4" type="video/mp4">
+        </video>
+        <p class="video-caption">Ulisses apresenta Ulyssia: </p>
+		<p class="video-caption">A diva diretamente do interior da Bahia 📍</p>
+		<p class="video-caption">Porque o babado local já ficou pequeno! 👑💅✨🌈</p>
+        <p class="stage-status" id="stage-status" role="status"></p>
+        <button class="button button-primary story-button" id="story-button" type="button" hidden>Clique para conhecer a história de Ulyssia <span>✦</span></button>
+      </div>
+    </div>
+
+  </section>
+  <audio id="presentation-music" preload="auto" aria-hidden="true">
+    <source src="assets/musics/music.mp3" type="audio/mpeg">
+  </audio>
+  <div class="diva-effects" id="diva-effects" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Festival das Divas, início"><span class="brand-star">✦</span><span>FESTIVAL<br><b>DAS DIVAS DRAG QUEEN'S</b></span><i>2026</i></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Navegação principal"><a href="#diva">A diva</a><a href="#talentos">Talentos</a><a href="#galeria">Galeria</a><a class="nav-cta" href="#final">A grande final <span>↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="edition"><span class="live-dot"></span> A TEMPORADA MAIS GLAMOUROSA <span class="edition-line"></span> 2026</div>
+        <p class="eyebrow">BAHIA APRESENTA</p>
+        <h1>ULYSSIA<br><em>BABADEIRA</em><span class="title-star">✳</span></h1>
+        <div class="hero-sub"><span class="number">024</span><span class="sub-line"></span><span>REPRESENTANTE<br><b>DA BAHIA</b></span></div>
+        <p class="slogan">“Se não é sobre mim,<br><strong>eu faço ser.</strong>”</p>
+        <a class="button button-primary" href="#diva">Conheça a diva <span>↓</span></a>
+        <p class="tiny-note">Candidata 024 · Atitude absolutamente real</p>
+      </div>
+      <div class="hero-art-wrap">
+        <div class="hero-video-caption">Como disse MC Bola: ela não anda, ela desfila! <span>👠💃✨</span><small>O salto chegou primeiro, o brilho pediu passagem e a modéstia ficou esperando no camarim. 💅👑🌟</small></div>
+        <video class="hero-art hero-runway-video" id="hero-runway-video" loop muted playsinline preload="none" poster="assets/images/imgdragqueen.jpeg" aria-label="Ulyssia desfila em seu figurino de diva">
+          <source src="assets/videos/desfile.mp4" type="video/mp4">
+        </video>
+      </div>
+      <a class="scroll-cue" href="#diva" aria-label="Rolar para conhecer a diva"><span></span> DESLIZE PARA O BABADO</a>
+    </section>
+
+    <section class="intro section-wrap" id="diva">
+      <div class="section-kicker"><span>01 / PERFIL DA FINALISTA</span><span class="kicker-rule"></span><span>QUEM É A LENDA?</span></div>
+      <div class="intro-grid"><div><p class="eyebrow">ELA NÃO CHEGOU. ELA FEZ ENTRADA.</p><h2>Uma presença<br>que <em>vira pauta.</em></h2></div>
+        <div class="intro-text"><p class="pullquote">“Algumas pessoas entram em uma sala. Ulyssia entra e imediatamente assume a pauta.”</p><p>Comunicativa, extravagante e dona de um carisma que não cabe no grupo da família, Ulyssia transforma qualquer conversa em evento televisionado. Ela tem opinião, tem argumento e, caso faltem os dois, tem um leque dramático.</p><p>Da Bahia para o palco — e do palco para o centro de qualquer assunto — a candidata 024 veio provar que confiança é um acessório que combina com tudo.</p><span class="signature">Dê um play e escute a história de Ulyssia Babadeira 👇 <b>✦</b></span></div></div>
+      <div class="voice-message" aria-label="Mensagem de voz da Ulyssia">
+        <img class="voice-avatar" src="assets/images/imgaudio.jpeg" alt="Foto de perfil da Ulyssia" loading="lazy">
+        <div class="voice-bubble">
+          <div class="voice-heading"><strong>Ulyssia Babadeira</strong><span>mensagem de voz</span></div>
+          <div class="voice-controls">
+            <button class="voice-play" id="voice-play" type="button" aria-label="Reproduzir áudio"><span id="voice-play-icon" aria-hidden="true">▶</span></button>
+            <div class="voice-timeline">
+              <input id="voice-seek" class="voice-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Posição do áudio" disabled>
+              <div class="voice-time"><span id="voice-current">0:00</span><span id="voice-duration">--:--</span></div>
+            </div>
+            <span class="voice-mic" aria-hidden="true">♫</span>
+          </div>
+          <audio id="ulyssia-voice" preload="metadata" src="assets/musics/ulyssia_apresetacao.mp3"></audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="talents section-wrap" id="talentos">
+      <div class="section-kicker"><span>02 / HABILIDADES DE ALTO RISCO</span><span class="kicker-rule"></span><span>JURADOS, ANOTEM</span></div>
+      <div class="talents-heading"><h2>Talentos <em>questionáveis.</em><br>Resultados inesquecíveis.</h2><p>Treinada em situações que ninguém pediu.</p></div>
+      <div class="talent-grid">
+        <article class="talent-card"><span class="card-index">01</span><span class="talent-icon">✦</span><h3>Oratória compulsória</h3><p>Responde “rapidinho” e inaugura uma nova temporada de discursos.</p></article>
+        <article class="talent-card"><span class="card-index">02</span><span class="talent-icon">◉</span><h3>Radar de fofocas</h3><p>Capta um sussurro a três ambientes de distância. Com contexto.</p></article>
+        <article class="talent-card"><span class="card-index">03</span><span class="talent-icon">♛</span><h3>Autoconfiança inabalável</h3><p>Se a vida fecha uma porta, ela já entra pela janela em salto alto.</p></article>
+        <article class="talent-card"><span class="card-index">04</span><span class="talent-icon">✧</span><h3>Presença de palco</h3><p>Até a fila do café vira tapete vermelho quando ela está na fila.</p></article>
+        <article class="talent-card"><span class="card-index">05</span><span class="talent-icon">〰</span><h3>Participação especial</h3><p>Qualquer conversa ganha participação, comentário e pós-créditos.</p></article>
+        <article class="talent-card"><span class="card-index">06</span><span class="talent-icon">♡</span><h3>Sensibilidade artística</h3><p>Enxerga potencial dramático até no áudio de “ok”.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap" id="galeria">
+      <div class="section-kicker"><span>03 / GALERIA DA DIVA</span><span class="kicker-rule"></span><span>CLOSES E BASTIDORES</span></div>
+      <div class="gallery-heading"><div><p class="eyebrow">DOS BASTIDORES AO TAPETE VERMELHO</p><h2>O clima da diva.<br><em>O babado vem depois.</em></h2></div><p>Da reunião de pauta ao close, Ulyssia prova que a produção nunca tira folga — só troca de peruca. Cada foto tem uma história e pelo menos uma entrada triunfal.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-feature" data-full="assets/images/galeria1.jpeg" aria-label="Ampliar foto de Ulyssia no expediente"><img src="assets/images/galeria1.jpeg" alt="Ulyssia de peruca rosa maquiada diante do computador no trabalho" loading="lazy"><span class="gallery-tag">EXPEDIENTE COM GLAMOUR · Planilha aberta, close maior ainda. 💻💅</span><span class="gallery-zoom">↗</span></button>
+        <button class="gallery-item" data-full="assets/images/galeria2.jpeg" aria-label="Ampliar foto de Ulyssia de chapéu no campo"><img src="assets/images/galeria2.jpeg" alt="Ulyssia de chapéu preto, peruca rosa e maquiagem colorida ao ar livre" loading="lazy"><span class="gallery-tag">COWGIRL DO BABADO · Agro é pop e o chapéu já pediu cachê. 🤠✨</span><span class="gallery-zoom">↗</span></button>
+        <button class="gallery-item" data-full="assets/images/galeria3.jpeg" aria-label="Ampliar close de Ulyssia com óculos escuros"><img src="assets/images/galeria3.jpeg" alt="Close de Ulyssia com peruca rosa, óculos escuros e batom vermelho" loading="lazy"><span class="gallery-tag">CLOSE COM PROTEÇÃO UV · Para não ofuscar os figurantes. 😎💄</span><span class="gallery-zoom">↗</span></button>
+      </div>
+      <p class="gallery-footnote">✳ Não aceitamos reclamações de brilho excessivo nem pedidos para a diva parar de roubar a cena. 💖</p>
+    </section>
+
+    <section class="crown-section section-wrap">
+      <div class="crown-copy"><p class="eyebrow">04 / MANIFESTO DA COROA</p><h2>Por que Ulyssia<br>merece <em>a coroa?</em></h2><p>Excelentíssimo júri, a resposta é simples: porque o universo já fez o casting.</p><a href="#final" class="text-link">Considerem este argumento <span>↗</span></a></div>
+      <div class="reasons"><div class="reason"><b>01</b><span><strong>Entrega presença</strong><small>Mesmo quando o evento é “só uma passadinha”.</small></span><i>✦</i></div><div class="reason"><b>02</b><span><strong>Representa com orgulho</strong><small>A Bahia e todas as conversas paralelas.</small></span><i>✦</i></div><div class="reason"><b>03</b><span><strong>Já tem o discurso</strong><small>Falta apenas descobrir quem está com o microfone.</small></span><i>✦</i></div><div class="reason"><b>04</b><span><strong>Nasceu pronta</strong><small>O ensaio geral foi a vida inteira.</small></span><i>✦</i></div></div>
+    </section>
+
+    <section class="judges section-wrap" id="avaliacao"><div class="judges-inner"><div class="section-kicker"><span>05 / ENVELOPE LACRADO</span><span class="kicker-rule"></span><span>AVALIAÇÃO ESPECIAL</span></div><div class="judges-content"><div class="mystery-icon"><span>?</span><i>✦</i></div><div><p class="eyebrow">UMA PALAVRA DO JÚRI</p><h2>A produção<br>está <em>observando.</em></h2><p>A organização preparou uma avaliação especial para nossa finalista. O resultado será revelado em breve.</p></div></div><div class="video-placeholder"><div class="play-mark">▶</div><div><strong>PRONUNCIAMENTO ESPECIAL</strong><span>O vídeo oficial da jurada aparece aqui em breve.</span></div><span class="coming-soon">EM BREVE</span></div></div></section>
+
+    <section class="final section-wrap" id="final"><div class="final-confetti" aria-hidden="true">✦　✧　✳　✦　✧</div><p class="eyebrow">BAHIA, PREPARE O GRITO</p><h2>A coroa tem dona.<br>O palco tem estrela.<br><em>E a Bahia tem sua representante!</em></h2><figure class="final-crown-figure"><img class="final-crown-photo" src="assets/images/coroa.jpeg" alt="Drag queen de peruca rosa usando uma coroa dourada com pedras vermelhas" loading="lazy"></figure><div class="final-name">ULYSSIA BABADEIRA <span>· 024 ·</span></div><div class="final-seal">GRANDE<br><b>FINAL</b><small>2026</small></div><a class="button button-light" href="#inicio">Voltar para o topo <span>↑</span></a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-star">✦</span><span>FESTIVAL<br><b>DAS DIVAS</b></span><i>2026</i></a><p>Brilho, talento e uma boa dose de babado. Até a próxima entrada triunfal!</p><a href="#inicio" class="back-top">VOLTAR AO TOPO ↑</a></footer>
+  <dialog class="lightbox" aria-label="Imagem ampliada"><button class="lightbox-close" aria-label="Fechar imagem">×</button><img src="" alt=""></dialog>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
